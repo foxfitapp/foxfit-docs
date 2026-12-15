@@ -47,8 +47,8 @@
 
 ## Панель клуба и сайт
 
-- [Войти в панель и дать доступ сотруднику](https://foxfitapp.ru/help-dashboard-access-and-menu)
-- [Посмотреть статистику клуба и скачать список пользователей](https://foxfitapp.ru/help-dashboard-statistics)
+- [Как войти в панель клуба и запросить доступ](https://foxfitapp.ru/help-dashboard-access-and-menu)
+- [Как посмотреть статистику клуба в панели FoxFit](https://foxfitapp.ru/help-dashboard-statistics)
 - [Настроить товары, цены и категории магазина](https://foxfitapp.ru/help-dashboard-store-products)
 - [Добавить подписки в магазин и снять их с продажи](https://foxfitapp.ru/help-publish-fitness-subscriptions)
 - [Настроить направления занятий и добавить расписание на сайт](https://foxfitapp.ru/help-dashboard-schedule-widget)
@@ -58,7 +58,7 @@
 - [Добавить ссылки в «Ещё» и переименовать вкладки](https://foxfitapp.ru/help-extra-menu-items)
 - [Загрузить документы клуба и логотипы](https://foxfitapp.ru/help-dashboard-files)
 - [Настроить запрет записи за неявку и позднюю отмену](https://foxfitapp.ru/help-dashboard-no-show-restriction)
-- [Восстановить вход после смены телефона](https://foxfitapp.ru/help-session-control)
+- [Как восстановить вход после смены телефона](https://foxfitapp.ru/help-session-control)
 
 ## Новости и уведомления
 
@@ -75,7 +75,7 @@
 
 - [Проверить версии 1С и расширений FoxFit](https://foxfitapp.ru/help-version-compatibility)
 - [Подключить клиентское приложение FoxFit к 1С](https://foxfitapp.ru/help-install-foxfitclient)
-- [Проверить подключение к системе учёта и часовой пояс](https://foxfitapp.ru/help-dashboard-connection)
+- [Как проверить связь с 1С и время занятий](https://foxfitapp.ru/help-dashboard-connection)
 - [Проверить оплату и чек](https://foxfitapp.ru/help-payments-and-receipts)
 - [Подключить автоматическую оплату подписок в 1С](https://foxfitapp.ru/help-recurring-service-setup)
 - [Задать в 1С цену, взнос и условия заморозки подписки](https://foxfitapp.ru/help-recurring-membership-create)
@@ -110,9 +110,9 @@
 - [Найти клиента в воронке и проверить историю передач](https://foxfitapp.ru/help-one-c-client-state)
 - [Проверить команду, статистику и расписание](https://foxfitapp.ru/help-trainer-coordinator-control)
 
-## Права сотрудников и отчёты в 1С
+## Работа сотрудников и отчёты в 1С
 
-- [Выдать сотруднику доступ в Тренер 2.0](https://foxfitapp.ru/help-one-c-employee-access)
+- [Как подготовить доступ сотрудника к FoxFit Тренер 2.0](https://foxfitapp.ru/help-one-c-employee-access)
 - [Настроить департамент и доступные услуги тренеров](https://foxfitapp.ru/help-one-c-departments)
 - [Выбрать отчёт по клиентам, тренерам и плану](https://foxfitapp.ru/help-one-c-manager-reports)
 
